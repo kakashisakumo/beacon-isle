@@ -4,7 +4,7 @@ A small 3D open world for Android about gliding, climbing and living on an isle 
 
 ## Get it
 
-1. On an Android phone, open **[BeaconIsle.apk](https://github.com/kakashisakumo/beacon-isle/releases/latest/download/BeaconIsle.apk)** (31 MB).
+1. On an Android phone, open **[BeaconIsle.apk](https://github.com/kakashisakumo/beacon-isle/releases/latest/download/BeaconIsle.apk)** (55 MB).
 2. Allow your browser to install apps when Android asks.
 3. Open the game. The first start takes longer while it prepares the graphics.
 
@@ -19,3 +19,4 @@ It needs a 64-bit phone with Vulkan, which most phones from recent years have. N
 - Talks with the mayor, the judge and the president are answered by an AI model running on Cloudflare.
 
 The three files in each release are what the game itself downloads: `BeaconIsle.apk`, `update.json` and `update.pck`.
+
