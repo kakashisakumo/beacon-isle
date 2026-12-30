@@ -1,8 +1,18 @@
 # Beacon Isle
 
-A small 3D open world for Android about gliding, climbing and living on an isle where ordinary things go wrong. Light six beacons, work your way up from plumber to president, build a house, or make an isle of your own and let others vote on it.
+A small 3D open world for Android and Windows about gliding, climbing and living on an isle where ordinary things go wrong. Light six beacons, work your way up from plumber to president, build a house, or make an isle of your own and let others vote on it.
 
 ## Get it
+
+### On a Windows PC
+
+1. Download **[BeaconIsle-PC.zip](https://github.com/kakashisakumo/beacon-isle/releases/latest/download/BeaconIsle-PC.zip)** (71 MB).
+2. Right-click it, choose *Extract All*, and open the folder `Beacon Isle`.
+3. Start `BeaconIsle.exe`. Windows may say it does not know the program, because it is not signed: choose *More info*, then *Run anyway*.
+
+It needs 64-bit Windows 10 or 11 and a graphics card with Vulkan. The first start can take a minute. New versions download by themselves here too.
+
+### On an Android phone
 
 1. On an Android phone, open **[BeaconIsle.apk](https://github.com/kakashisakumo/beacon-isle/releases/latest/download/BeaconIsle.apk)** (55 MB).
 2. Allow your browser to install apps when Android asks.
@@ -18,5 +28,5 @@ It needs a 64-bit phone with Vulkan, which most phones from recent years have. N
 - The server keeps your name, a salted hash of your password, your look, your progress, your house, the isles you publish, your votes and the names you block. Voice is passed on and never stored. A report keeps the last ten minutes or less of chat on that isle, and is removed after 60 days, when the next report comes in. You can erase your account in the game.
 - Talks with the mayor, the judge and the president are answered by an AI model running on Cloudflare.
 
-The three files in each release are what the game itself downloads: `BeaconIsle.apk`, `update.json` and `update.pck`.
+The other files in each release are updates that the game downloads by itself.
 
